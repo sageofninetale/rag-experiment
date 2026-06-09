@@ -1,0 +1,9 @@
+llama-index
+llama-index-vector-stores-chroma
+llama-index-embeddings-huggingface
+llama-index-readers-file
+llama-index-llms-groq
+chromadb
+pymupdf
+streamlit
+python-dotenv
